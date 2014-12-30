@@ -21,4 +21,6 @@ First specific what kind of files using the new ``Edgar`` basic object
 
 Then pass ``ingest_stock()`` with a stock ticker to ingest and a directory to store the downloaded docs into ``file_downloader()``
 
-ingestor.file_downloader(edgar.ingest_stock("AAPL"), downloaded_docs_directory)
+::
+
+    ingestor.file_downloader(edgar.ingest_stock("AAPL"), downloaded_docs_directory)
