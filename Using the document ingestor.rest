@@ -7,6 +7,8 @@ To start using the library, first import ``Ingestor`` and ``Edgar``
 
     from ingestor import Ingestor, Edgar
 
+``Edgar`` (US) and ``Sedar`` (Canada) are currently supported. Note however that the flows are a bit different. Read the wiki for more information on the ``Sedar`` flow.
+
 Simple Download Workflow
 -----------------------
 
