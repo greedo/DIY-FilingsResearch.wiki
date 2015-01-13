@@ -31,3 +31,12 @@ Sedar Download Workflow Note
 -----------------------
 
 The ``Sedar`` workflow is very similar to the ``Edgar`` workflow except that you will see a browser windo w launched. This is to capture cookies. Once the browser is launched you will need to click on a document link on the page. This will open up a CAPTCHA window. Solve the CAPTCHA and then close all the browser windows. The downloader should proceed normally assumed you solved the CAPTCHA correctly.
+
+Sedar PDF Conversion Note
+-----------------------
+
+`Sedar` has chosen to make the majority of their filing documents available via PDF. PyLucene does not support indexing PDF documents. So you will need to convert the PDF documents to text and then index this text. A conversion script has been provide your convenience at https://github.com/greedo/DIY-FilingsResearch/blob/master/scripts/convert.sh You will need to install PDFMiner first. This can be done by a simple:
+
+::
+
+    pip install pdfminer
